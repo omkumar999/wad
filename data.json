@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Rahul Sharma",
+    "email": "rahul.sharma@gmail.com",
+    "password": "rahul123"
+  },
+  {
+    "name": "Anjali Verma",
+    "email": "anjali.verma@gmail.com",
+    "password": "anjali456"
+  },
+  {
+    "name": "Amit Patel",
+    "email": "amit.patel@gmail.com",
+    "password": "amit789"
+  },
+  {
+    "name": "Sneha Joshi",
+    "email": "sneha.joshi@gmail.com",
+    "password": "sneha321"
+  },
+  {
+    "name": "Vikram Singh",
+    "email": "vikram.singh@gmail.com",
+    "password": "vikram654"
+  }
+]
